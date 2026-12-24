@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1nfvybac7lj7"
-path="res://.godot/imported/UFO TILTING TOWARDS.png-4fa0c40f3eb23ecebf5f9509483be6bd.ctex"
+path="res://.godot/imported/Tilt.png-6fc8efd6191f4cdac2081fc028513008.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://UFO TILTING TOWARDS.png"
-dest_files=["res://.godot/imported/UFO TILTING TOWARDS.png-4fa0c40f3eb23ecebf5f9509483be6bd.ctex"]
+source_file="res://Tilt.png"
+dest_files=["res://.godot/imported/Tilt.png-6fc8efd6191f4cdac2081fc028513008.ctex"]
 
 [params]
 
