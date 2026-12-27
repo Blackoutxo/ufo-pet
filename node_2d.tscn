@@ -389,7 +389,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ta5nu")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Hovering",
 "speed": 12.0
 }, {
@@ -622,7 +622,7 @@ animations = [{
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=156016470]
 sprite_frames = SubResource("SpriteFrames_y32ns")
-animation = &"Tilt"
+animation = &"Hovering"
 script = ExtResource("3_epypp")
 
 [node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=33025734]
